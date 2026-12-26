@@ -1,0 +1,1 @@
+# SCTECH_Projeto_Avaliativo_Modulo_2_Machine_Learning_e_Vis-o_Computacional_-T3-
